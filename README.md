@@ -1,2 +1,102 @@
-# lexherit
-LexHerit — Cross-Border Estate Planning Platform. Digital wills leveraging EU Succession Regulation 650/2012 choice-of-law election. Build-first beachhead concept from Kvasir innovation wargame (Dec 2026).
+# LexHerit — Cross-Border Estate Planning Platform
+
+> **Status:** Build-first beachhead | **Wargame score:** 87.0/130 (conditional winner) | **Role:** Build first (months 0-8)
+
+## The Problem
+
+**Tens of millions of EU residents** live outside their country of nationality or hold assets in 2+ member states:
+- ~14M EU citizens live in another member state (Eurostat 2024)
+- ~29M third-country nationals reside in the EU
+- Cross-border successions have become the norm for this group
+
+Under **EU Succession Regulation 650/2012** (Brussels IV), these people can **elect which country's law governs their entire estate** (Art. 22) — potentially avoiding forced-heirship conflicts (FR réserve, ES legitimaria) and saving six figures.
+
+**Almost nobody knows this right exists.** No consumer platform operationalizes it.
+
+## The Solution
+
+The first multilingual digital estate platform that **"passports" a will across the single market**:
+
+| Layer | Capability |
+|---|---|
+| **Choice-of-Law Engine** | Detects cross-border exposure, optimal Art. 22 election analysis |
+| **Will Generation** | EU-compliant, formality-correct drafts per jurisdiction |
+| **Notary Routing** | Certified notary network in any member state |
+| **GDPR Vault** | Asset registry, digital-legacy credentials, executor instructions |
+| **Life-Event Monitoring** | Refresh triggers on residency/nationality/asset changes |
+
+## Business Model
+
+| Revenue Stream | Mechanics | Potential |
+|---|---|---|
+| Subscriptions | EUR 8-15/mo (vault + monitoring + updates) | Recurring base |
+| Document + notary fees | EUR 150-800/engagement (coordination fee) | Primary consumer monetization |
+| B2B API/white-label | Per-seat licensing for banks/insurers | Highest-leverage stream (Y2-3) |
+| Digital-legacy tier | Credential handover add-on | Retention anchor |
+
+## Target Customers
+
+- **Cross-border families:** Retired Nordics/Germans in ES/PT/IT, intra-EU professionals, binational couples
+- **Expats & digital nomads:** Settling in the EU, multiple residencies
+- **B2B2C:** Private banks, insurers, pension providers, relocation services
+
+## Market Opportunity
+
+| Layer | Value |
+|---|---|
+| TAM | EUR 200-280m/yr (25-30M addressable adults x 1.5-2.5% annual purchase x ~EUR 300 + B2B2C EUR 40-80m) |
+| SAM | EUR 60-90m (NL+DE+FR+ES/PT corridors ~30% of addressable population) |
+| SOM (Y3) | EUR 2.5-4.5m ARR (8-15k customers + 2-4 bank white-labels) |
+
+## Why LexHerit Wins the Wargame
+
+| Dimension | Score | Why |
+|---|---|---|
+| Technical feasibility | 8/10 | Deterministic rules engine, 6-8 mo MVP |
+| Financial viability | 6/10 | ~90% recurring/automated, fast to cash |
+| Regulatory risk | 6/10 | No licence needed (behind notaries) |
+| Time to market | 7/10 | Revenue in months vs 12-18 for ExitPass |
+| Execution complexity | 7/10 | Single-sided demand, corridor-by-corridor |
+
+## Key Risks & Mitigations
+
+| Risk | Severity | Mitigation |
+|---|---|---|
+| Structural churn (episodic need) | High | Lead with one-time pricing; B2B2C bank embedding (CAC→0) |
+| UPL boundary | High | Lawyer-reviewed templates; notary closes; "not legal advice" discipline |
+| Digital wills invalid | High | Route through notaries (Art. 27 formalities under national law) |
+| Paid CAC too high | High | **No broad paid acquisition** — organic + B2B2C only (binding constraint) |
+| EU substitution (ECS digitalisation) | Medium | Position as planning/comprehension layer above state paperwork |
+
+## Launch Sequence
+
+1. **NL beachhead** — expat density, English-first, Thuisnotaris precedent (EUR 445-599 online-notarial)
+2. **DE** — largest market; EUR 99 players prove floor but can't do cross-border election
+3. **FR/ES/PT** — expat-retirement property corridors
+4. **B2B2C scale** — NL/DE/CH banks and insurers as the scale channel
+
+## Team Consensus
+
+LexHerit is the **conditional winner** (87.0 vs 79.5/130) and the **first build**. It provides:
+- Fast revenue to fund runway
+- Proven rules engine + notary routing
+- Shared platform skeleton for ExitPass (document engine, jurisdiction packs, multilingual content ops)
+
+**Mandatory 30-day validations:** WTP/retention test + one B2B2C channel LOI + UPL legal opinion in 2 launch jurisdictions.
+
+---
+
+## Documents
+
+| File | Description |
+|---|---|
+| [BUSINESS_PLAN.md](BUSINESS_PLAN.md) | Complete business model canvas and strategy |
+| [VALUE_PROPOSITION.md](VALUE_PROPOSITION.md) | Customer segments, personas, and value prop |
+| [MARKET_ANALYSIS.md](MARKET_ANALYSIS.md) | TAM/SAM/SOM, competition, launch strategy |
+| [FINANCIAL_ANALYSIS.md](FINANCIAL_ANALYSIS.md) | Unit economics, projections, funding needs |
+| [TECHNICAL_ASSESSMENT.md](TECHNICAL_ASSESSMENT.md) | Architecture, stack, feasibility |
+| [WARGAME_RESULTS.md](WARGAME_RESULTS.md) | Team consensus and decision matrix |
+
+---
+
+*Concept generated by Kvasir innovation panel — Dec 2026. All figures are estimates [A] unless marked [E] (evidence-based).*
